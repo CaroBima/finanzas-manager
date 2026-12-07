@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
 
+//prueba 
 export function usePeriodo() {
   const [searchParams, setSearchParams] = useSearchParams()
   const now = new Date()
