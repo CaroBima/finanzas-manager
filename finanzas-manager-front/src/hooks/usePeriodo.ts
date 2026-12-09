@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 
 //prueba 
 //prueba 2
+//prueba 3
 export function usePeriodo() {
   const [searchParams, setSearchParams] = useSearchParams()
   const now = new Date()
